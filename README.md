@@ -27,3 +27,6 @@
    ```bash
    git clone https://github.com/sergeyTabakaev/cashflow-django.git
    cd cashflow-django
+#транзакции <img width="2540" height="1281" alt="транзакции" src="https://github.com/user-attachments/assets/845511c5-39f5-4245-a692-3fb1cd8a311d" />
+#на примере статусов, расширение списков 
+<img width="2559" height="1253" alt="статусы и их расширение" src="https://github.com/user-attachments/assets/8ff8d3ee-16b7-47a2-b824-b383e4437de8" />
